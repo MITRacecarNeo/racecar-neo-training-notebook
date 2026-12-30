@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 828" role="img" aria-labelledby="t d">
+<title id="t">Model Training for Car Follow</title>
+<desc id="d">Nine steps in three stages: label pictures on the car, train the model in Google Colab, then follow with it on the car. The computer switches from the car WiFi to the internet and back.</desc>
+<defs><linearGradient id="g"><stop offset=".22" stop-color="#a01936"/><stop offset="1" stop-color="#f49a4b"/></linearGradient><clipPath id="c"><rect width="1200" height="828" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="828" fill="#2f2d38"/><rect width="1200" height="10" fill="url(#g)"/></g>
+<text x="40" y="68" font-family="Barlow Semi Condensed" font-weight="700" font-size="44" text-anchor="start" fill="#ffffff">Model Training for Car Follow</text>
+<rect x="24" y="92" width="1152" height="188" rx="12" fill="#423f52"/>
+<text x="44" y="134" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">On the Car: Camera Label</text>
+<rect x="1032" y="104" width="124" height="38" rx="19" fill="#e3e3eb"/>
+<text x="1094.116" y="132" font-family="Barlow" font-weight="600" font-size="24" text-anchor="middle" fill="#231f20">Car WiFi</text>
+<rect x="44" y="154" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="76" cy="188" r="19" fill="#f49a4b"/>
+<text x="76" y="197" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">1</text>
+<text x="106" y="198" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Capture</text>
+<text x="60" y="244" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Choose a dataset. Snap</text>
+<g transform="translate(328 166)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="0" y="10" width="54" height="36" rx="5"/><path d="M16 10l5-8h12l5 8"/><circle cx="27" cy="28" r="10"/></g>
+<path d="M402 199l14 10-14 10z" fill="#f49a4b"/>
+<rect x="424" y="154" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="456" cy="188" r="19" fill="#f49a4b"/>
+<text x="456" y="197" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">2</text>
+<text x="486" y="198" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Label</text>
+<text x="440" y="244" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Draw boxes. Save labels</text>
+<g transform="translate(708 166)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="0" y="4" width="54" height="42" rx="3" stroke-dasharray="7 6"/><path d="M12 36v-9l6-9h18l6 9v9z"/></g>
+<path d="M782 199l14 10-14 10z" fill="#f49a4b"/>
+<rect x="804" y="154" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="836" cy="188" r="19" fill="#f49a4b"/>
+<text x="836" y="197" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">3</text>
+<text x="866" y="198" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Download</text>
+<text x="820" y="244" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Click Download dataset</text>
+<g transform="translate(1088 166)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M27 0v28M15 18l12 12 12-12M2 34v12h50V34"/></g>
+<path d="M64 290v36" stroke="#f49a4b" stroke-width="5" stroke-linecap="round"/><path d="M50 324h28l-14 20z" fill="#f49a4b"/>
+<text x="96" y="326" font-family="JetBrains Mono" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">camlabel_cars.zip</text>
+<text x="1156" y="326" font-family="Barlow" font-weight="600" font-size="26" text-anchor="end" fill="#f49a4b">Switch the computer to the internet</text>
+<rect x="24" y="354" width="1152" height="188" rx="12" fill="#423f52"/>
+<text x="44" y="396" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">In Google Colab: Training Notebook</text>
+<rect x="1035" y="366" width="121" height="38" rx="19" fill="#f49a4b"/>
+<text x="1095.328" y="394" font-family="Barlow" font-weight="600" font-size="24" text-anchor="middle" fill="#231f20">Internet</text>
+<rect x="44" y="416" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="76" cy="450" r="19" fill="#f49a4b"/>
+<text x="76" y="459" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">4</text>
+<text x="106" y="460" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Upload Pictures</text>
+<text x="60" y="506" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Choose the ZIP file</text>
+<g transform="translate(328 428)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M27 32V2M15 14L27 2l12 12M2 34v12h50V34"/></g>
+<path d="M402 461l14 10-14 10z" fill="#f49a4b"/>
+<rect x="424" y="416" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="456" cy="450" r="19" fill="#f49a4b"/>
+<text x="456" y="459" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">5</text>
+<text x="486" y="460" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Train</text>
+<text x="440" y="506" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Run the cells in order</text>
+<g transform="translate(708 428)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M2 0v46h52"/><path d="M8 36c10-2 12-24 42-28"/></g>
+<path d="M782 461l14 10-14 10z" fill="#f49a4b"/>
+<rect x="804" y="416" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="836" cy="450" r="19" fill="#f49a4b"/>
+<text x="836" y="459" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">6</text>
+<text x="866" y="460" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Export</text>
+<text x="820" y="506" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Compile for the Edge TPU</text>
+<g transform="translate(1088 428)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="11" y="8" width="32" height="32" rx="3"/><path d="M19 8V0M27 8V0M35 8V0M19 48v-8M27 48v-8M35 48v-8M11 16H3M11 24H3M11 32H3M51 16h-8M51 24h-8M51 32h-8"/></g>
+<path d="M64 552v36" stroke="#f49a4b" stroke-width="5" stroke-linecap="round"/><path d="M50 586h28l-14 20z" fill="#f49a4b"/>
+<text x="96" y="588" font-family="JetBrains Mono" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">my_model_edgetpu.tflite</text>
+<text x="1156" y="588" font-family="Barlow" font-weight="600" font-size="26" text-anchor="end" fill="#f49a4b">Switch the computer to the car WiFi</text>
+<rect x="24" y="616" width="1152" height="188" rx="12" fill="#423f52"/>
+<text x="44" y="658" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">On the Car: Car Follow</text>
+<rect x="1032" y="628" width="124" height="38" rx="19" fill="#e3e3eb"/>
+<text x="1094.116" y="656" font-family="Barlow" font-weight="600" font-size="24" text-anchor="middle" fill="#231f20">Car WiFi</text>
+<rect x="44" y="678" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="76" cy="712" r="19" fill="#f49a4b"/>
+<text x="76" y="721" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">7</text>
+<text x="106" y="722" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Upload Model</text>
+<text x="60" y="768" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Click Upload</text>
+<g transform="translate(328 690)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M27 32V2M15 14L27 2l12 12M2 34v12h50V34"/></g>
+<path d="M402 723l14 10-14 10z" fill="#f49a4b"/>
+<rect x="424" y="678" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="456" cy="712" r="19" fill="#f49a4b"/>
+<text x="456" y="721" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">8</text>
+<text x="486" y="722" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Select</text>
+<text x="440" y="768" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Click Use</text>
+<g transform="translate(708 690)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="27" cy="24" r="22"/><path d="M16 25l8 8 14-17"/></g>
+<path d="M782 723l14 10-14 10z" fill="#f49a4b"/>
+<rect x="804" y="678" width="352" height="110" rx="10" fill="#2f2d38"/><circle cx="836" cy="712" r="19" fill="#f49a4b"/>
+<text x="836" y="721" font-family="Barlow" font-weight="600" font-size="26" text-anchor="middle" fill="#231f20">9</text>
+<text x="866" y="722" font-family="Barlow Semi Condensed" font-weight="700" font-size="30" text-anchor="start" fill="#ffffff">Follow</text>
+<text x="820" y="768" font-family="Barlow" font-weight="500" font-size="25" text-anchor="start" fill="#e3e3eb">Raise Speed slowly</text>
+<g transform="translate(1088 690)" fill="none" stroke="#f49a4b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0 36V26l5-9h14l5 9v10z"/><path d="M32 36V26l5-9h12l5 9v10z"/></g>
+</svg>
