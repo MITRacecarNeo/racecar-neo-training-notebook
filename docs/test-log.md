@@ -37,3 +37,35 @@ Four validation pictures are too few to compare the two mAP50 values.
 ### Conclusion
 
 Supported outside Colab. Next: a full run in Colab with pictures from the car.
+
+---
+
+## 2 - 2026-12-30
+
+### Setup
+
+The dataset, training and results cells run in order on a Raspberry Pi 5, CPU only, with Ultralytics 8.4.265 and a dataset from Camera Label. A first full run in Google Colab trained and exported a model that the car loads, but stopped in step 4: `results.png` was not found.
+
+### Hypothesis
+
+Step 4 runs when it reads `results.svg`.
+
+### Parameters
+
+| Name | Value | Unit |
+| ---- | ----- | ---- |
+| Pictures | 49 (39 training, 10 validation) | - |
+| Epochs | 2 | - |
+| Image size | 320 | pixels |
+
+### Observations
+
+| Result | Value |
+| ------ | ----- |
+| Cells that ran | all 4 |
+| Chart file | `results.svg`, 2050 x 962 pixels |
+| mAP50 | 0.71 |
+
+### Conclusion
+
+Supported outside Colab. Next: step 4 in Colab.

@@ -4,6 +4,7 @@ import json
 import re
 import zipfile
 from pathlib import Path
+from types import SimpleNamespace
 
 import nbformat
 import pytest
@@ -55,6 +56,16 @@ def test_code_compiles(notebook):
 
 def test_the_training_tools_are_pinned(notebook):
     assert re.search(r"ultralytics==\d+\.\d+\.\d+", cell_with(notebook, "%pip install"))
+
+
+def test_the_results_chart_is_the_file_the_tools_write(notebook, tmp_path):
+    """The pinned Ultralytics version writes results.svg, not results.png."""
+    (tmp_path / "results.svg").write_text("<svg>chart</svg>")
+    source = cell_with(notebook, "results.svg").split("scores =")[0].split("\n\n", 1)[1]
+    shown = []
+    names = {"Path": Path, "HTML": str, "display": shown.append}
+    exec(source, {**names, "training": SimpleNamespace(save_dir=tmp_path)})
+    assert "<svg>chart</svg>" in shown[0]
 
 
 def test_model_size_and_export_match_the_car(notebook):
