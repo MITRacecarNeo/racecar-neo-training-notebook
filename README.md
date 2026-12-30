@@ -33,7 +33,7 @@ Input pictures are 320 x 320 pixels. The Coral takes 12 to 13 ms per picture, wh
 
 **On the car's WiFi: Camera Label**
 
-1. **Capture.** Open Camera Label from the car's home page. Click **New dataset**. Type a name. Click **Create**. Point the camera at the object. Click **Snap**.
+1. **Capture.** Open Camera Label from the car's home page. Click **New dataset**. Type a name. Click **Create**. Point the camera at the object. Click **Capture**.
 2. **Label.** Click a picture. Type the class name. Draw a box around every object in the picture. Click **Save labels**.
 3. **Download.** Click **Download dataset**. The browser saves a ZIP file named after the dataset, such as `camlabel_cars.zip`.
 
